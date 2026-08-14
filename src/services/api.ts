@@ -1,7 +1,8 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://api-prod.vcareprojectmanagement.com/api",
+  baseURL: "https://staging-api.vcareprojectmanagement.com/api",
+  // baseURL: "https://api-prod.vcareprojectmanagement.com/api",
   // baseURL: "http://192.168.1.38:8001/api",
   // baseURL: "http://localhost:8001/api",
 });
